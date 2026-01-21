@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nilson Som Equipadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Logo centralizada -->
+    <div class="logo">
+        <img src="logo.png" alt="Nilson Som Equipadora">
+    </div>
+
+    <!-- Título -->
+    <h1>Nilson Som Equipadora</h1>
+
+    <!-- Menu de botões -->
+    <div class="menu">
+        <button onclick="mostrarConteudo('home')">Home</button>
+        <button onclick="mostrarConteudo('servicos')">Serviços</button>
+        <button onclick="mostrarConteudo('galeria')">Galeria</button>
+        <button onclick="mostrarConteudo('contato')">Contato</button>
+    </div>
+
+    <!-- Área de conteúdo -->
+    <div id="conteudo">
+        <div id="home" class="aba">
+            <h2>Bem-vindo à Nilson Som Equipadora</h2>
+            <p>Especialistas em som automotivo e acessórios. Qualidade e excelência em todos os serviços!</p>
+        </div>
+
+        <div id="servicos" class="aba" style="display:none;">
+            <h2>Serviços</h2>
+            <ul>
+                <li>Instalação de som automotivo</li>
+                <li>Amplificadores e subwoofers</li>
+                <li>Iluminação e acessórios personalizados</li>
+            </ul>
+        </div>
+
+        <div id="galeria" class="aba" style="display:none;">
+            <h2>Galeria</h2>
+            <p>Confira alguns dos nossos trabalhos:</p>
+            <div class="galeria-imagens">
+                <img src="exemplo1.jpg" alt="Trabalho 1">
+                <img src="exemplo2.jpg" alt="Trabalho 2">
+            </div>
+        </div>
+
+        <div id="contato" class="aba" style="display:none;">
+            <h2>Contato</h2>
+            <p>Fale conosco pelo WhatsApp: <a href="https://wa.me/5584988378514" target="_blank">(84) 98837-8514</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* Fundo da página */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #000000; /* fundo preto */
+    color: #D8BFD8; /* lilás para textos */
+    margin: 0;
+}
+
+/* Logo centralizada */
+.logo img {
+    display: block;
+    margin: 0 auto 20px auto;
+    max-width: 200px;
+    height: auto;
+    border-radius: 10px; /* opcional */
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: #8B0000; /* vermelho vinho */
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Menu de botões */
+.menu {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu button {
+    margin: 5px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #800080; /* lilás escuro */
+    color: #D8BFD8; /* lilás claro */
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    background-color: #A020F0; /* lilás vibrante */
+}
+
+/* Área do conteúdo */
+#conteudo {
+    background-color: #111111; /* quase preto */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #800080;
+}
+
+/* Títulos dentro do conteúdo */
+#conteudo h2 {
+    color: #8B0000; /* vermelho vinho */
+    margin-top: 0;
+}
+
+/* Galeria de imagens */
+.galeria-imagens img {
+    max-width: 200px;
+    margin: 10px;
+    border-radius: 8px;
+}
